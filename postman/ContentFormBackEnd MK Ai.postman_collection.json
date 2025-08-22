@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "6b3e0c94-8b09-4700-bc86-ee060400e4db",
+		"name": "ContentFormBackEnd MK Ai",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39617583"
+	},
+	"item": [
+		{
+			"name": "SubmitFomr",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"oussmaa\",\r\n    \"email\": \"Oussama@gmail.com\",\r\n    \"message\": \"Hello There\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/submit",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"submit"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
